@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 </head>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
@@ -29,7 +32,7 @@
   <div class="max-w-[1200px] mx-auto px-6 md:px-8 flex items-center justify-between h-[76px]">
     
     <!-- Logo -->
-    <a href="homepageduplikat2.html" class="inline-flex items-center gap-3 no-underline group">
+    <a href="index.html" class="inline-flex items-center gap-3 no-underline group">
       <div class="relative h-12 w-auto flex items-center justify-center overflow-hidden">
         <img src="./Untitled_design__5_-removebg-preview.png" class="h-12 w-auto object-contain block transform group-hover:scale-105 transition-transform duration-300" alt="Logo Hafiza Edukasi">
       </div>
@@ -41,7 +44,7 @@
 
     <!-- MENU DESKTOP -->
     <div class="hidden md:flex items-center gap-8">
-      <a href="homepageduplikat2.html" class="text-[0.875rem] font-semibold text-slate-600 hover:text-teal-600 no-underline transition-colors duration-200">Beranda</a>
+      <a href="index.html" class="text-[0.875rem] font-semibold text-slate-600 hover:text-teal-600 no-underline transition-colors duration-200">Beranda</a>
       <a href="aboutusduplikat.html" class="text-[0.875rem] font-semibold text-slate-600 hover:text-teal-600 no-underline transition-colors duration-200">Tentang Kami</a>
 
       <!-- Dropdown Layanan (Text Teal karena sub-menu aktif) -->
@@ -59,7 +62,7 @@
       </div>
       <div>
         <div class="font-bold text-[0.875rem] text-slate-900 group-hover/item:text-teal-600 transition-colors">Dream High Course</div>
-        <p class="text-[0.75rem] text-slate-500 mt-0.5 leading-normal">Pelatihan &amp; konsultasi global bertaraf internasional.</p>
+        <!-- <p class="text-[0.75rem] text-slate-500 mt-0.5 leading-normal">Pelatihan &amp; konsultasi global bertaraf internasional.</p> -->
       </div>
     </a>
     
@@ -69,7 +72,7 @@
       </div>
       <div>
         <div class="font-bold text-[0.875rem] text-slate-900 group-hover/item:text-teal-600 transition-colors">Nara Excellent Academy</div>
-        <p class="text-[0.75rem] text-slate-500 mt-0.5 leading-normal">Bimbingan belajar adaptif &amp; kurikulum personal.</p>
+        <!-- <p class="text-[0.75rem] text-slate-500 mt-0.5 leading-normal">Bimbingan belajar adaptif &amp; kurikulum personal.</p> -->
       </div>
     </a>
     
@@ -79,7 +82,7 @@
       </div>
       <div>
         <div class="font-bold text-[0.875rem] text-slate-900 group-hover/item:text-teal-600 transition-colors">Hafiza Edu Research</div>
-        <p class="text-[0.75rem] text-slate-500 mt-0.5 leading-normal">Riset saintifik &amp; pelatihan pengidik profesional.</p>
+        <!-- <p class="text-[0.75rem] text-slate-500 mt-0.5 leading-normal">Riset saintifik &amp; pelatihan pengidik profesional.</p> -->
       </div>
     </a>
     
@@ -102,7 +105,7 @@
   <!-- MENU MOBILE -->
   <div class="hidden max-h-0 opacity-0 overflow-hidden md:hidden flex-col bg-white border-t border-slate-100 transition-all duration-300 ease-in-out shadow-[0_15px_30px_rgba(15,23,42,0.06)]" id="mobileMenu">
     <div class="px-6 py-5 flex flex-col gap-2">
-      <a href="homepageduplikat2.html" class="text-[0.95rem] font-bold text-slate-700 no-underline py-2.5 px-4 rounded-xl hover:bg-slate-50 hover:text-teal-600 transition-all" onclick="closeMenu()">Beranda</a>
+      <a href="index.html" class="text-[0.95rem] font-bold text-slate-700 no-underline py-2.5 px-4 rounded-xl hover:bg-slate-50 hover:text-teal-600 transition-all" onclick="closeMenu()">Beranda</a>
       <a href="aboutusduplikat.html" class="text-[0.95rem] font-bold text-slate-700 no-underline py-2.5 px-4 rounded-xl hover:bg-slate-50 hover:text-teal-600 transition-all" onclick="closeMenu()">Tentang Kami</a>
 
       <!-- Dropdown Mobile Layanan (Berubah Teal karena isinya ada yang aktif) -->
@@ -134,174 +137,125 @@
 
 
 
-<!-- ==========================================
-     1. DREAM HIGH HERO SECTION (STANDARDIZED)
-     ========================================== -->
-<section id="dream-high-premium" class="relative min-h-screen flex items-center bg-[#f8fafc] overflow-hidden pt-33  pb-10  md:pt-32 font-sans selection:bg-teal-600 selection:text-white">
+<!-- ==================== MAIN SECTION: DREAM HIGH ==================== -->
+<section id="about-dream" class="relative flex items-center bg-[#f8fafc] overflow-hidden pt-36 pb-20 md:pt-40 md:pb-32 font-sans selection:bg-teal-600 selection:text-white">
   
-  <!-- BACKGROUND GEOMETRIC GRID SUBTLE -->
-   <div class="absolute inset-0 bg-[linear-gradient(to_right,#e2e8f0_1px,transparent_1px),linear-gradient(to_bottom,#e2e8f0_1px,transparent_1px)] bg-[size:5rem_5rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_30%,#000_70%,transparent_100%)] opacity-70 pointer-events-none"></div>
-   <!-- <div class="absolute inset-0 bg-[linear-gradient(to_right,#94a3b8_1px,transparent_1px),linear-gradient(to_bottom,#94a3b8_1px,transparent_1px)] bg-[size:5rem_5rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_30%,#000_70%,transparent_100%)] opacity-90 pointer-events-none"></div> -->
-  <!-- AMBIENT GLOW EFFECT -->
+  <div class="absolute inset-0 bg-[linear-gradient(to_right,#e2e8f0_1px,transparent_1px),linear-gradient(to_bottom,#e2e8f0_1px,transparent_1px)] bg-[size:5rem_5rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_30%,#000_70%,transparent_100%)] opacity-60 pointer-events-none"></div>
+  
   <div class="absolute top-[10%] right-[-5%] w-[600px] h-[600px] rounded-full bg-teal-500/15 blur-[120px] pointer-events-none"></div>
   <div class="absolute bottom-[-10%] left-[-5%] w-[450px] h-[450px] rounded-full bg-cyan-500/10 blur-[100px] pointer-events-none"></div>
 
-  <!-- CONTAINER UTAMA -->
-  <div class="relative max-w-[1200px] mx-auto px-4 md:px-8 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center z-10">
-    
-    <!-- SISI KIRI: AMBISI TEXT & BRANDING -->
-    <div class="lg:col-span-7 flex flex-col items-start text-left mt-6 lg:-mt-12">
-      
-      <!-- Premium Badge dengan Proteksi Anti-Gepeng (shrink-0) -->
-      <div class="inline-flex items-center gap-3 px-3 py-1.5 rounded-full bg-[#e6f5f4] border border-[#b3e0de] text-[#00857e] text-[0.78rem] font-bold tracking-wider uppercase mb-6 shadow-sm max-w-full">
-        <!-- WADAH LOGO -->
-        <div class="w-10 h-10 flex items-center justify-center overflow-hidden rounded-full bg-white p-1 shadow-sm shrink-0">
-          <img 
-            src="./Untitled design (7).png" 
-            alt="Dream High Mini Logo" 
-            class="w-full h-full object-contain shrink-0" 
-          />
-        </div>
-        <!-- Teks pendukung -->
-        <div class="flex items-center gap-2 min-w-0 pr-2">
-          <span class="text-slate-800 font-extrabold tracking-widest text-[0.8rem] sm:text-[0.85rem] whitespace-nowrap">Dream High</span>
-          <span class="w-[2px] h-4 bg-[#00857e]/30 rounded-full shrink-0"></span>
-          <span class="text-[#00857e] text-[0.72rem] sm:text-[0.78rem] truncate">Course &amp; Consulting</span>
-        </div>
-      </div>
-      
-      <!-- Judul Utama Bold & Tipografi Elite -->
-      <h1 class="text-[clamp(2.3rem,5vw,3.5rem)] font-black text-slate-950 leading-[1.15] tracking-tight mb-5">
-        Raih Peluang Karier <br />
-        <span class="text-[#009890]">Di Kancah Internasional</span>
-      </h1>
-      
-      <!-- Garis Aksen Struktural -->
-      <div class="w-16 h-1 bg-[#009890] rounded mb-6"></div>
-      
-      <!-- Deskripsi Berbobot -->
-      <p class="text-slate-600 text-[1.1rem] max-w-[580px] leading-relaxed font-normal">
-        Akselerasi kesiapan Anda menuju pasar kerja global. Kami menghadirkan pendampingan intensif sertifikasi <span class="text-slate-900 font-bold">PTE Academic</span>, konsultasi program <span class="text-slate-900 font-bold">Working Holiday Visa (WHV)</span>, serta optimasi berkas administrasi internasional.
-      </p>
-      
-    </div>
-    
-    <!-- SISI KANAN: MODEL VISUAL & TRANSPARENT FLOATING WIDGETS -->
-    <div class="lg:col-span-5 relative flex justify-center items-center w-full h-[480px] mt-8 lg:mt-0">
-      
-      <!-- Bingkai Ornamen Kotak Statis -->
-      <div class="absolute top-4 left-8 w-[280px] h-[360px] border-2 border-dashed border-[#009890]/20 rounded-[2rem] pointer-events-none hidden sm:block"></div>
-      
-      <!-- Foto Model Utama -->
-      <div class="absolute top-0 w-[280px] h-[360px] rounded-[2rem] overflow-hidden shadow-[0_20px_50px_rgba(15,23,42,0.15)] border-4 border-white z-10 transform -rotate-2 hover:rotate-0 transition-transform duration-500">
-        <img 
-          src="https://images.pexels.com/photos/3762800/pexels-photo-3762800.jpeg?auto=compress&cs=tinysrgb&w=600" 
-          alt="Global Career Success" 
-          class="w-full h-full object-cover"
-        />
-        <div class="absolute inset-0 bg-gradient-to-t from-teal-950/20 via-transparent to-transparent"></div>
-      </div>
-      
-      <!-- Floating Card 1: PTE SCORE -->
-      <div class="absolute top-16 -left-4 z-20 bg-white border border-slate-100 p-3.5 rounded-2xl shadow-[0_10px_25px_rgba(15,23,42,0.05)] flex items-center gap-3 transform -rotate-3 hover:rotate-0 transition-all duration-300">
-        <div class="w-9 h-9 rounded-xl bg-[#e6f5f4] flex items-center justify-center text-[#009890] text-sm font-bold animate-[spin_6s_linear_infinite]">
-          ✓
-        </div>
-        <div>
-          <h4 class="text-xs font-bold text-slate-900">PTE Preparation</h4>
-          <p class="text-[0.68rem] text-[#009890] font-semibold">Target Score Achieved</p>
-        </div>
-      </div>
-      
-      <!-- Floating Card 2: WHV APPROVED -->
-      <div class="absolute bottom-16 right-4 z-20 bg-white border border-slate-100 p-3.5 rounded-2xl shadow-[0_10px_25px_rgba(15,23,42,0.05)] flex items-center gap-3 transform rotate-3 hover:rotate-0 transition-all duration-300">
-        <div class="w-10 h-10 rounded-xl bg-slate-50 flex items-center justify-center relative overflow-hidden shrink-0 shadow-inner">
-          <span class="absolute inline-flex h-full w-full rounded-xl bg-emerald-400 opacity-20 animate-ping"></span>
-          <svg class="w-7 h-5 relative z-10 rounded-sm shadow-sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600">
-            <path fill="#00008b" d="M0 0h1200v600H0z"/>
-            <path fill="#fff" d="M0 0h600v300H0zM0 0v300l600-300zm600 0V300L0 0z"/>
-            <path fill="#b22222" d="M0 100h600v100H0zm250-100v300h100V0z"/>
-            <path fill="#fff" d="M0 0l224 112V75L75 0zm0 300l224-112v37L37 300zm600 0L376 188v37l187 75zm0-300L376 112V75L525 0z"/>
-            <path fill="#b22222" d="M0 0l200 100h24L0 12zm0 300l200-100h24L0 288zm600 0L400 200h-24l224 112zm0-300L400 100h-24L600 12z"/>
-            <path fill="#fff" d="M150 0v300M0 150h600" stroke="#fff" stroke-width="30"/>
-            <path fill="#b22222" d="M150 0v300M0 150h600" stroke="#b22222" stroke-width="20"/>
-            <path fill="#fff" d="M300 450l14 44 46-4-32 33 27 37-43-17-30 35 2-46-41-21 45-12z"/>
-            <path fill="#fff" d="M900 150l4 13 14-1-10 10 8 11-13-5-9 10 1-14-12-6 13-4zm0 200l3 10 10-1-7 7 6 8-10-4-7 7 1-10-9-5 10-3zm100-75l3 10 10-1-7 7 6 8-10-4-7 7 1-10-9-5 10-3zm-200 0l3 10 10-1-7 7 6 8-10-4-7 7 1-10-9-5 10-3zm100-75l2 7 7 0-5 5 4 6-7-3-5 5 1-7-6-3 7-2z"/>
-          </svg>
-        </div>
-        <div>
-          <h4 class="text-xs font-bold text-slate-900">WHV Australia</h4>
-          <p class="text-[0.68rem] text-emerald-600 font-semibold">Verified Migration Path</p>
-        </div>
-      </div>
-      
-    </div>
-    
-  </div>
-</section>
-
-<!-- ==========================================
-     2. ABOUT DREAM SECTION (STANDARDIZED SPACING)
-     ========================================== -->
-<section id="about-dream" class="bg-[#f8fafc] py-20 md:py-28 relative overflow-hidden font-sans selection:bg-teal-600 selection:text-white">
-  <div class="max-w-[1200px] mx-auto px-4 md:px-8">
-    
+  <div class="max-w-[1200px] mx-auto px-6 md:px-8 relative z-10 w-full">
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
       
-      <!-- SISI KIRI: KONTEN TEKS RINGKAS -->
-      <div class="lg:col-span-7 flex flex-col items-start">
+      <div class="lg:col-span-7 flex flex-col items-start w-full">
         
-        <!-- Badge Atas -->
-        <span class="inline-block px-4 py-1.5 rounded-full bg-[#e6f5f4] text-[#00857e] text-[0.78rem] font-bold border border-[#b3e0de] tracking-wide uppercase mb-4">
-          Tentang Dream High
-        </span>
+        <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-teal-50 border border-teal-200 text-teal-800 text-[0.8rem] font-bold uppercase tracking-wider mb-6 shadow-sm max-w-full">
+          <div class="w-6 h-6 flex items-center justify-center overflow-hidden rounded-full bg-white p-0.5 shadow-sm shrink-0">
+            <img src="./Untitled design (7).png" alt="Logo Dream High" class="w-full h-full object-contain" />
+          </div>
+          <div class="flex items-center gap-2 min-w-0 pr-1">
+            <span class="text-slate-900 font-black tracking-widest text-[0.7rem] whitespace-nowrap">Dream High Course Consulting</span>
+            <!-- <span class="w-[1px] h-3 bg-teal-600/30 rounded-full shrink-0"></span>
+            <span class="text-teal-700 text-[0.72rem] lowercase normal-case font-bold truncate">Course &amp; Consulting</span> -->
+          </div>
+        </div>
         
-        <!-- Judul Utama -->
-        <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-black text-slate-900 mb-6 leading-tight tracking-tight">
-          Menjembatani Potensi Lokal <br class="hidden sm:inline" />Menuju <span class="text-[#009890]">Peluang Global</span>
+       <h2 class="text-[clamp(1.7rem,4vw,2.5rem)] font-black text-slate-950 mb-5 leading-[1.25] tracking-tight">
+          Persiapan  Menuju <br class="hidden sm:inline" />
+          <span class="text-teal-600">Karier Global</span>
         </h2>
         
-        <!-- Deskripsi Narasi -->
-        <div class="flex flex-col gap-4 text-slate-600 text-[1rem] leading-[1.75] font-normal max-w-[620px] mb-8">
+        <div class="flex flex-col gap-4 text-slate-900 text-[0.95rem] md:text-[1.02rem] leading-relaxed font-normal max-w-[620px] mb-8 tracking-wide">
           <p>
-            Didirikan pada tahun 2024 oleh <span class="text-slate-900 font-bold">Rafika Hafiza</span> dan <span class="text-slate-900 font-bold">Muhammad Farid</span>, Dream High hadir sebagai respon nyata untuk mengatasi keterbatasan akses masyarakat terhadap karier internasional.
+            Dream High hadir sebagai wadah pemberdayaan inklusif untuk memangkas kesenjangan akses karir internasional bagi SDM Indonesia.kami fokus melejitkan kesiapan kerja global melalui ekosistem pelatihan bahasa Inggris intensif, bimbingan dokumen, dan pendampingan program visa kerja luar negeri.
           </p>
-          <p>
-            Sebagai entitas <span class="italic text-[#009890] font-semibold">sociopreneur</span>, kami memangkas kompleksitas migrasi kerja luar negeri melalui ekosistem pelatihan bahasa terpadu, bimbingan dokumen, dan pendampingan program visa strategis secara transparan serta inklusif.
-          </p>
+          <!-- <p>
+            As a sociopreneur venture, kami fokus melejitkan kesiapan kerja global melalui ekosistem pelatihan bahasa Inggris intensif, bimbingan dokumen, dan pendampingan program visa kerja luar negeri secara transparan.
+          </p> -->
         </div>
         
-        <!-- Baris Tag Pills -->
-        <div class="flex flex-wrap gap-2.5">
-          <span class="bg-slate-50 border border-slate-200 px-4 py-1.5 rounded-full text-[0.82rem] text-slate-600 font-bold tracking-wide">
-            Sociopreneur
-          </span>
-          <span class="bg-slate-50 border border-slate-200 px-4 py-1.5 rounded-full text-[0.82rem] text-slate-600 font-bold tracking-wide">
-            Global Readiness
-          </span>
-          <span class="bg-slate-50 border border-slate-200 px-4 py-1.5 rounded-full text-[0.82rem] text-slate-600 font-bold tracking-wide">
-            Inklusif &amp; Berdampak
-          </span>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full">
+          
+          <div class="p-4 bg-white border border-slate-100 rounded-xl shadow-sm hover:shadow-md transition-all duration-300">
+            <div class="flex items-center gap-2 text-[0.95rem] text-slate-950 font-black mb-1">
+              <span class="text-teal-600 text-base">🌐</span>
+              PTE Preparation
+            </div>
+            <p class="text-xs text-slate-900 font-normal leading-relaxed">Pelatihan bahasa Inggris intensif (PTE) terstruktur untuk penunjang utama syarat visa.</p>
+          </div>
+
+          <div class="p-4 bg-white border border-slate-100 rounded-xl shadow-sm hover:shadow-md transition-all duration-300">
+            <div class="flex items-center gap-2 text-[0.95rem] text-slate-950 font-black mb-1">
+              <span class="text-teal-600 text-base">📄</span>
+              WHV Consultation
+            </div>
+            <p class="text-xs text-slate-900 font-normal leading-relaxed">Konsultasi Working Holiday Visa (WHV) komprehensif guna membuka peluang kerja di Australia.</p>
+          </div>
+
+          <div class="p-4 bg-white border border-slate-100 rounded-xl shadow-sm hover:shadow-md transition-all duration-300 sm:col-span-2">
+            <div class="flex items-center gap-2 text-[0.95rem] text-slate-950 font-black mb-1">
+              <span class="text-teal-600 text-base">🤝</span>
+              Document Support
+            </div>
+            <p class="text-xs text-slate-900 font-normal leading-relaxed">Pendampingan penuh dalam pengurusan administrasi dan dokumen internasional secara aman, legal, dan transparan.</p>
+          </div>
+
         </div>
         
       </div>
-        
-      <!-- SISI KANAN: FRAME FOTO & FLOATING BADGE -->
-      <div class="hidden lg:flex lg:col-span-5 relative justify-center items-center w-full mt-6 lg:mt-0">
+      
+      <div class=" lg:flex lg:col-span-5 relative justify-center items-center w-full">
         <div class="relative w-full max-w-[400px]">
           
-          <!-- Foto Utama -->
-          <img 
-            src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=800" 
-            alt="Tim Dream High" 
-            class="w-full h-[300px] object-cover rounded-[24px] shadow-[0_15px_30px_rgba(15,23,42,0.04)] border border-slate-100 block" 
-          />
-          
-          <!-- Floating Year Badge -->
-          <div class="absolute -bottom-4 -left-4 bg-[#009890] text-white px-5 py-3.5 rounded-xl shadow-[0_10px_25px_rgba(0,152,144,0.2)] flex flex-col items-center justify-center min-w-[110px] border border-white/10">
-            <span class="text-[1.8rem] font-black leading-none">2024</span>
-            <span class="text-[0.68rem] font-bold tracking-wider uppercase opacity-90 mt-1 whitespace-nowrap">Berdiri Sejak</span>
+          <div class="absolute -inset-4 rounded-full bg-gradient-to-tr from-[#009890]/20 to-cyan-500/10 blur-md pointer-events-none scale-110"></div>
+          <div class="absolute -top-4 -left-4 w-[280px] h-[360px] border-2 border-dashed border-[#009890]/20 rounded-[2rem] pointer-events-none"></div>
+
+          <div class="absolute -top-8 -right-8 w-32 h-32 rounded-full border border-dashed border-[#009890]/40 flex items-center justify-center p-2 opacity-80 animate-[spin_20s_linear_infinite]">
+            <svg class="w-full h-full text-[#009890]/30" viewBox="0 0 100 100" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="50" cy="50" r="40" fill="none" stroke="currentColor" stroke-dasharray="4 4" stroke-width="1.5"/>
+              <path d="M50 20 L53 28 L62 28 L55 33 L58 42 L50 36 L42 42 L45 33 L38 28 L47 28 Z" />
+              <path d="M70 45 L72 50 L78 50 L73 53 L75 59 L70 55 L65 59 L67 53 L62 50 L68 50 Z" transform="scale(0.6) translate(30, 20)"/>
+            </svg>
           </div>
+
+          <div class="relative w-full h-[320px] rounded-[24px] overflow-hidden shadow-[0_15px_30px_rgba(15,23,42,0.04)] border border-slate-100 bg-white z-10 block">
+            <img src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Tim Dream High" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/10 via-transparent to-transparent"></div>
+          </div>
+          
+            <div class="absolute -bottom-5 -left-5 bg-white p-2 rounded-full shadow-[0_12px_30px_rgba(15,23,42,0.15)] border border-slate-100 z-20 flex items-center justify-center">
+  <div class="w-16 h-16 rounded-full overflow-hidden border border-slate-200 shadow-inner flex items-center justify-center relative">
+    <span class="absolute inline-flex h-full w-full rounded-full bg-[#00008b]/20 opacity-70 animate-ping"></span>
+    <span class="absolute inline-flex h-[80%] w-[80%] rounded-full bg-teal-400/30 opacity-40 animate-ping" style="animation-delay: 0.5s;"></span>
+    
+    <svg class="w-full h-full scale-150 object-cover relative z-10" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600">
+      <rect width="1200" height="600" fill="#00008B"/>
+
+      <g id="union_jack">
+        <path d="M0,0 L600,300 M0,300 L600,0" stroke="#FFFFFF" stroke-width="60"/>
+        <path d="M0,0 L300,150" stroke="#B22222" stroke-width="20" stroke-dasharray="0,20,300,0"/>
+        <path d="M600,300 L300,150" stroke="#B22222" stroke-width="20" stroke-dasharray="0,0,300,20"/>
+        <path d="M0,300 L300,150" stroke="#B22222" stroke-width="20" stroke-dasharray="0,0,300,20"/>
+        <path d="M600,0 L300,150" stroke="#B22222" stroke-width="20" stroke-dasharray="0,20,300,0"/>
+        <path d="M300,0 V300 M0,150 H600" stroke="#FFFFFF" stroke-width="100"/>
+        <path d="M300,0 V300 M0,150 H600" stroke="#B22222" stroke-width="60"/>
+      </g>
+
+      <path d="M300,355 L311,385 L342,378 L323,404 L347,424 L316,427 L320,459 L300,435 L280,459 L284,427 L253,424 L277,404 L258,378 L289,385 Z" fill="#FFFFFF"/>
+
+      <path d="M900,440 L907,460 L928,455 L915,472 L931,486 L911,488 L913,510 L900,494 L887,510 L889,488 L869,486 L885,472 L872,455 L893,460 Z" fill="#FFFFFF"/>
+
+      <path d="M750,210 L757,230 L778,225 L765,242 L781,256 L761,258 L763,280 L750,264 L737,280 L739,258 L719,256 L735,242 L722,225 L743,230 Z" fill="#FFFFFF"/>
+
+      <path d="M900,60 L907,80 L928,75 L915,92 L931,106 L911,108 L913,130 L900,114 L887,130 L889,108 L869,106 L885,92 L872,75 L893,80 Z" fill="#FFFFFF"/>
+
+      <path d="M1050,210 L1057,230 L1078,225 L1065,242 L1081,256 L1061,258 L1063,280 L1050,264 L1037,280 L1039,258 L1019,256 L1035,242 L1022,225 L1043,230 Z" fill="#FFFFFF"/>
+
+      <path d="M950,285 L954,296 L966,296 L956,303 L960,315 L950,307 L940,315 L944,303 L934,296 L946,296 Z" fill="#FFFFFF"/>
+    </svg>
+  </div>
+</div>
           
         </div>
       </div>
@@ -310,520 +264,338 @@
   </div>
 </section>
 
-<!-- ==========================================
-     3. PROGRAMS SECTION (STANDARDIZED SPACING)
-     ========================================== -->
-<section id="programs-premium" class="bg-[#f8fafc] py-20 md:py-28 relative overflow-hidden font-sans selection:bg-teal-600 selection:text-white">
-  
-  <!-- Ambient Dot Matrix Background Pattern -->
-  <div class="absolute inset-0 bg-[radial-gradient(#e2e8f0_1px,transparent_1px)] [background-size:24px_24px] opacity-70 pointer-events-none"></div>
-  
-  <div class="max-w-[1200px] mx-auto px-4 md:px-8 relative z-10">
+
+<section id="pricing-section" class="bg-[#f8fafc] pt-10 pb-16 relative overflow-hidden font-sans selection:bg-teal-600 selection:text-white">
+  <div class="max-w-[1200px] mx-auto px-4 sm:px-6 md:px-8">
     
-    <!-- HEADER SEKSI TERPUSAT -->
-    <div class="text-center mb-20">
-      <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-teal-50 border border-teal-200 text-teal-800 text-[0.78rem] font-bold uppercase tracking-wider mb-4 shadow-sm">
-        Layanan Kami
+    <div class="text-center mb-12 md:mb-16">
+      <span class="inline-block px-4 py-1.5 rounded-full bg-[#e6f5f4] text-[#00857e] text-[0.78rem] font-bold border border-[#b3e0de] tracking-wide uppercase mb-3.5">
+        PTE Course for WHV
       </span>
-      <h2 class="text-[clamp(2.2rem,4vw,3.2rem)] font-black text-slate-950 mb-5 leading-tight tracking-tight">
-        Program Terbaik Untuk Anda
+      <h2 class="text-[clamp(1.6rem,5vw,2.5rem)] font-black text-slate-950 mb-3 leading-tight px-2">
+        PROGRAM APRIL 2026
       </h2>
-      <div class="w-12 h-1 bg-teal-600 rounded mx-auto mb-5"></div>
-      <p class="max-w-[620px] mx-auto text-slate-600 text-[1.05rem] leading-relaxed">
-        Dari persiapan bahasa Inggris hingga pendampingan migrasi kerja, kami hadir mendampingi setiap langkah strategis masa depan Anda.
+      <p class="max-w-[620px] mx-auto text-slate-600 text-[0.95rem] sm:text-[1.02rem] leading-relaxed font-normal px-4">
+        Pilih tipe kelas bimbingan PTE yang paling sesuai dengan target dan waktu luang Anda.
       </p>
     </div>
-    
-    <!-- GRID KARTU PROGRAM -->
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10">
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 max-w-[840px] mx-auto items-stretch px-2 sm:px-0">
       
-      <!-- KARTU 1: KURSUS PTE ACADEMIC -->
-      <div class="group bg-white p-8 lg:p-10 rounded-[32px] border border-slate-100 shadow-[0_10px_30px_rgba(15,23,42,0.03)] flex flex-col justify-between relative overflow-hidden transition-all duration-300">
-        <div class="absolute top-0 inset-x-0 h-[4px] bg-sky-500"></div>
-        <div class="mb-8">
-          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-sky-50 to-sky-100 text-sky-600 flex items-center justify-center mb-8">
-            <svg class="w-6 h-6 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
-              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
-              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
-            </svg>
+      <div class="bg-white rounded-[24px] overflow-hidden border border-slate-200 flex flex-col justify-between shadow-sm hover:shadow-md transition-all duration-300">
+        <div class="flex flex-col h-full">
+          <div class="bg-[#1e6fff] p-5 sm:p-6 text-white relative">
+            <!-- <span class="absolute top-4 right-4 bg-white/20 text-[0.62rem] sm:text-[0.65rem] font-black px-2.5 py-1 rounded-full uppercase tracking-wider backdrop-blur-sm">
+              Promo Terbatas
+            </span> -->
+            <h3 class="text-[1.4rem] sm:text-[1.6rem] font-black tracking-tight leading-none pr-20">REGULAR CLASS</h3>
+            <p class="text-white/80 text-[0.75rem] sm:text-[0.8rem] font-medium mt-1.5 uppercase tracking-wider">Kelas Kelompok</p>
           </div>
-          <h3 class="text-slate-950 text-[1.4rem] font-extrabold mb-3 tracking-tight group-hover:text-sky-600 transition-colors duration-300">
-            Kursus PTE Academic
-          </h3>
-          <p class="text-slate-600 text-[0.95rem] leading-relaxed">
-            Persiapan ujian PTE dengan metode terstruktur, materi terlengkap, dan simulasi ujian berkala.
-          </p>
-        </div>
-        <ul class="flex flex-col gap-4 border-t border-slate-50 pt-6">
-          <li class="flex items-center gap-3 text-[0.93rem] text-slate-800 font-medium">
-            <span class="w-5 h-5 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 text-xs font-bold">✓</span>
-            Intensive Class
-          </li>
-          <li class="flex items-center gap-3 text-[0.93rem] text-slate-800 font-medium">
-            <span class="w-5 h-5 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 text-xs font-bold">✓</span>
-            Private 1-on-1
-          </li>
-          <li class="flex items-center gap-3 text-[0.93rem] text-slate-800 font-medium">
-            <span class="w-5 h-5 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 text-xs font-bold">✓</span>
-            Simulation Test
-          </li>
-          <li class="flex items-center gap-3 text-[0.93rem] text-slate-800 font-medium">
-            <span class="w-5 h-5 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 text-xs font-bold">✓</span>
-            Score Predictor
-          </li>
-        </ul>
-      </div>
-      
-      <!-- KARTU 2: KONSULTASI WHV -->
-      <div class="group bg-white p-8 lg:p-10 rounded-[32px] border border-slate-100 shadow-[0_10px_30px_rgba(15,23,42,0.03)] flex flex-col justify-between relative overflow-hidden transition-all duration-300">
-        <div class="absolute top-0 inset-x-0 h-[4px] bg-teal-600"></div>
-        <div class="mb-8">
-          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-teal-50 to-teal-100 text-teal-700 flex items-center justify-center mb-8">
-            <svg class="w-6 h-6 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
-              <circle cx="12" cy="12" r="10"/>
-              <line x1="2" y1="12" x2="22" y2="12"/>
-              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
-            </svg>
+          
+          <div class="p-5 sm:p-6 text-center bg-[#f0f5ff] mx-4 sm:mx-6 my-5 sm:my-6 rounded-2xl border border-[#d6e4ff]">
+            <p class="text-slate-400 text-[0.7rem] sm:text-[0.75rem] font-bold uppercase tracking-widest line-through mb-1 break-words">
+              Normal Price Rp 1.499.000
+            </p>
+            <p class="text-[#1e6fff] text-[0.65rem] sm:text-[0.7rem] font-black uppercase tracking-widest mb-1">Special Promo</p>
+            <p class="text-[1.75rem] sm:text-[2rem] font-black text-[#1e6fff] tracking-tight leading-none mb-1.5">Rp 1.000.000</p>
+            <p class="text-[#1e6fff]/70 text-[0.75rem] sm:text-[0.8rem] font-semibold">IDR 1,000,000</p>
           </div>
-          <h3 class="text-slate-950 text-[1.4rem] font-extrabold mb-3 tracking-tight group-hover:text-teal-700 transition-colors duration-300">
-            Konsultasi WHV
-          </h3>
-          <p class="text-slate-600 text-[0.95rem] leading-relaxed">
-            Pendampingan komprehensif program Working Holiday Visa tujuan Australia &amp; Selandia Baru.
-          </p>
+
+          <div class="px-5 sm:px-8 pb-6 flex-grow">
+            <p class="text-slate-400 text-[0.72rem] sm:text-[0.75rem] font-black uppercase tracking-wider mb-3.5">Benefits</p>
+            <ul class="flex flex-col gap-3 list-none p-0 m-0">
+              <li class="text-[0.85rem] sm:text-[0.9rem] text-slate-950 font-bold flex items-start gap-2.5 sm:gap-3">
+                <span class="w-5 h-5 rounded-full bg-[#e6f4ea] text-[#137333] flex items-center justify-center text-[0.7rem] font-black shrink-0 mt-0.5">✓</span>
+                <span class="leading-snug">24 kali pertemuan via zoom</span>
+              </li>
+              <li class="text-[0.85rem] sm:text-[0.9rem] text-slate-950 font-bold flex items-start gap-2.5 sm:gap-3">
+                <span class="w-5 h-5 rounded-full bg-[#e6f4ea] text-[#137333] flex items-center justify-center text-[0.7rem] font-black shrink-0 mt-0.5">✓</span>
+                <span class="leading-snug">90 menit/meeting</span>
+              </li>
+              <li class="text-[0.85rem] sm:text-[0.9rem] text-slate-950 font-bold flex items-start gap-2.5 sm:gap-3">
+                <span class="w-5 h-5 rounded-full bg-[#e6f4ea] text-[#137333] flex items-center justify-center text-[0.7rem] font-black shrink-0">✓</span>
+                <span class="leading-snug">Include template</span>
+              </li>
+              <li class="text-[0.85rem] sm:text-[0.9rem] text-slate-950 font-bold flex items-start gap-2.5 sm:gap-3">
+                <span class="w-5 h-5 rounded-full bg-[#e6f4ea] text-[#137333] flex items-center justify-center text-[0.7rem] font-black shrink-0">✓</span>
+                <span class="leading-snug">One on One Feedback</span>
+              </li>
+              <li class="text-[0.85rem] sm:text-[0.9rem] text-slate-950 font-bold flex items-start gap-2.5 sm:gap-3">
+                <span class="w-5 h-5 rounded-full bg-[#e6f4ea] text-[#137333] flex items-center justify-center text-[0.7rem] font-black shrink-0">✓</span>
+                <span class="leading-snug">Strategi per section</span>
+              </li>
+              <li class="text-[0.85rem] sm:text-[0.9rem] text-slate-950 font-bold flex items-start gap-2.5 sm:gap-3">
+                <span class="w-5 h-5 rounded-full bg-[#e6f4ea] text-[#137333] flex items-center justify-center text-[0.7rem] font-black shrink-0">✓</span>
+                <span class="leading-snug">Garansi sampai lulus target</span>
+              </li>
+              <li class="text-[0.85rem] sm:text-[0.9rem] text-slate-950 font-bold flex items-start gap-2.5 sm:gap-3">
+                <span class="w-5 h-5 rounded-full bg-[#e6f4ea] text-[#137333] flex items-center justify-center text-[0.7rem] font-black shrink-0">✓</span>
+                <span class="leading-snug">Cocok untuk pemula (level dasar)</span>
+              </li>
+            </ul>
+          </div>
         </div>
-        <ul class="flex flex-col gap-4 border-t border-slate-50 pt-6">
-          <li class="flex items-center gap-3 text-[0.93rem] text-slate-800 font-medium">
-            <span class="w-5 h-5 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 text-xs font-bold">✓</span>
-            Consulting Package
-          </li>
-          <li class="flex items-center gap-3 text-[0.93rem] text-slate-800 font-medium">
-            <span class="w-5 h-5 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 text-xs font-bold">✓</span>
-            Document Assistance
-          </li>
-          <li class="flex items-center gap-3 text-[0.93rem] text-slate-800 font-medium">
-            <span class="w-5 h-5 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 text-xs font-bold">✓</span>
-            Interview Prep
-          </li>
-          <li class="flex items-center gap-3 text-[0.93rem] text-slate-800 font-medium">
-            <span class="w-5 h-5 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 text-xs font-bold">✓</span>
-            Community Access
-          </li>
-        </ul>
+
+        <div class="p-5 sm:p-6 pt-0">
+          <a href="https://api.whatsapp.com/send?phone=6285185975993&text=Halo%20Dream%20High,%20saya%20ingin%20mendaftar%20PTE%20Course%20Regular%20Class." target="_blank" class="w-full py-3.5 bg-[#1e6fff] hover:bg-[#1559d4] text-white text-center font-bold text-[0.88rem] rounded-xl transition-all duration-150 flex items-center justify-center gap-2 no-underline shadow-sm">
+            <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z"/></svg>
+            <span>Konsultasi Sekarang</span>
+          </a>
+        </div>
       </div>
 
-      <!-- KARTU 3: PERSIAPAN STUDI & KARIER GLOBAL -->
-      <div class="group bg-white p-8 lg:p-10 rounded-[32px] border border-slate-100 shadow-[0_10px_30px_rgba(15,23,42,0.03)] flex flex-col justify-between relative overflow-hidden transition-all duration-300">
-        <div class="absolute top-0 inset-x-0 h-[4px] bg-amber-500"></div>
-        <div class="mb-8">
-          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-50 to-amber-100 text-amber-700 flex items-center justify-center mb-8">
-            <svg class="w-6 h-6 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
-              <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
-            </svg>
+      <div class="bg-white rounded-[24px] overflow-hidden flex flex-col justify-between shadow-md relative border-2 border-[#7b1fa2] transition-all duration-300">
+        <div class="flex flex-col h-full">
+          <div class="bg-gradient-to-r from-[#7b1fa2] to-[#9c27b0] p-5 sm:p-6 text-white relative">
+            <!-- <span class="absolute top-4 right-4 bg-white/20 text-[0.62rem] sm:text-[0.65rem] font-black px-2.5 py-1 rounded-full uppercase tracking-wider backdrop-blur-sm">
+              Best Premium
+            </span> -->
+            <h3 class="text-[1.4rem] sm:text-[1.6rem] font-black tracking-tight leading-none pr-20">PRIVATE CLASS</h3>
+            <p class="text-white/80 text-[0.75rem] sm:text-[0.8rem] font-medium mt-1.5 uppercase tracking-wider">1-on-1 Eksklusif</p>
           </div>
-          <h3 class="text-slate-950 text-[1.4rem] font-extrabold mb-3 tracking-tight group-hover:text-amber-600 transition-colors duration-300">
-            Persiapan Studi &amp; Karier Global
-          </h3>
-          <p class="text-slate-600 text-[0.95rem] leading-relaxed">
-            Bimbingan terarah untuk melanjutkan studi akademis, magang, dan karier profesional di luar negeri.
-          </p>
+          
+          <div class="p-5 sm:p-6 text-center bg-[#f3e5f5] mx-4 sm:mx-6 my-5 sm:my-6 rounded-2xl border border-[#e1bee7]">
+            <p class="text-slate-400 text-[0.7rem] sm:text-[0.75rem] font-bold uppercase tracking-widest line-through mb-1 break-words">
+              Normal Price Rp 1.999.000
+            </p>
+            <p class="text-[#7b1fa2] text-[0.65rem] sm:text-[0.7rem] font-black uppercase tracking-widest mb-1">Special Promo</p>
+            <p class="text-[1.75rem] sm:text-[2rem] font-black text-[#7b1fa2] tracking-tight leading-none mb-1.5">Rp 1.500.000</p>
+            <p class="text-[#7b1fa2]/70 text-[0.75rem] sm:text-[0.8rem] font-semibold">IDR 1,500,000</p>
+          </div>
+
+          <div class="px-5 sm:px-8 pb-6 flex-grow">
+            <p class="text-slate-400 text-[0.72rem] sm:text-[0.75rem] font-black uppercase tracking-wider mb-3.5">Benefits</p>
+            <ul class="flex flex-col gap-3 list-none p-0 m-0">
+              <li class="text-[0.85rem] sm:text-[0.9rem] text-slate-950 font-bold flex items-start gap-2.5 sm:gap-3">
+                <span class="w-5 h-5 rounded-full bg-[#e6f4ea] text-[#137333] flex items-center justify-center text-[0.7rem] font-black shrink-0 mt-0.5">✓</span>
+                <span class="leading-snug">24 kali pertemuan via zoom</span>
+              </li>
+              <li class="text-[0.85rem] sm:text-[0.9rem] text-slate-950 font-bold flex items-start gap-2.5 sm:gap-3">
+                <span class="w-5 h-5 rounded-full bg-[#e6f4ea] text-[#137333] flex items-center justify-center text-[0.7rem] font-black shrink-0 mt-0.5">✓</span>
+                <span class="leading-snug">90 menit/meeting </span>
+              </li>
+              <li class="text-[0.85rem] sm:text-[0.9rem] text-slate-950 font-bold flex items-start gap-2.5 sm:gap-3">
+                <span class="w-5 h-5 rounded-full bg-[#e6f4ea] text-[#137333] flex items-center justify-center text-[0.7rem] font-black shrink-0">✓</span>
+                <span class="leading-snug">Include template premium</span>
+              </li>
+              <li class="text-[0.85rem] sm:text-[0.9rem] text-slate-950 font-bold flex items-start gap-2.5 sm:gap-3">
+                <span class="w-5 h-5 rounded-full bg-[#e6f4ea] text-[#137333] flex items-center justify-center text-[0.7rem] font-black shrink-0">✓</span>
+                <span class="leading-snug">One on One Feedback khusus</span>
+              </li>
+              <li class="text-[0.85rem] sm:text-[0.9rem] text-slate-950 font-bold flex items-start gap-2.5 sm:gap-3">
+                <span class="w-5 h-5 rounded-full bg-[#e6f4ea] text-[#137333] flex items-center justify-center text-[0.7rem] font-black shrink-0">✓</span>
+                <span class="leading-snug">Strategi per section mendalam</span>
+              </li>
+              <li class="text-[0.85rem] sm:text-[0.9rem] text-slate-950 font-bold flex items-start gap-2.5 sm:gap-3">
+                <span class="w-5 h-5 rounded-full bg-[#e6f4ea] text-[#137333] flex items-center justify-center text-[0.7rem] font-black shrink-0">✓</span>
+                <span class="leading-snug">Garansi sampai lulus target</span>
+              </li>
+              <li class="text-[0.85rem] sm:text-[0.9rem] text-slate-950 font-bold flex items-start gap-2.5 sm:gap-3">
+                <span class="w-5 h-5 rounded-full bg-[#e6f4ea] text-[#137333] flex items-center justify-center text-[0.7rem] font-black shrink-0">✓</span>
+                <span class="leading-snug">Cocok untuk pemula (level dasar)</span>
+              </li>
+            </ul>
+          </div>
         </div>
-        <ul class="flex flex-col gap-4 border-t border-slate-50 pt-6">
-          <li class="flex items-center gap-3 text-[0.93rem] text-slate-800 font-medium">
-            <span class="w-5 h-5 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 text-xs font-bold">✓</span>
-            Study Abroad Prep
-          </li>
-          <li class="flex items-center gap-3 text-[0.93rem] text-slate-800 font-medium">
-            <span class="w-5 h-5 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 text-xs font-bold">✓</span>
-            Career Consulting
-          </li>
-          <li class="flex items-center gap-3 text-[0.93rem] text-slate-800 font-medium">
-            <span class="w-5 h-5 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 text-xs font-bold">✓</span>
-            CV &amp; Portfolio
-          </li>
-          <li class="flex items-center gap-3 text-[0.93rem] text-slate-800 font-medium">
-            <span class="w-5 h-5 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 text-xs font-bold">✓</span>
-            Interview Coaching
-          </li>
-        </ul>
+
+        <div class="p-5 sm:p-6 pt-0">
+          <a href="https://api.whatsapp.com/send?phone=6285185975993&text=Halo%20Dream%20High,%20saya%20ingin%20mendaftar%20PTE%20Course%20Private%20Class." target="_blank" class="w-full py-3.5 bg-gradient-to-r from-[#7b1fa2] to-[#9c27b0] hover:from-[#6a1b9a] hover:to-[#8e24aa] text-white text-center font-bold text-[0.88rem] rounded-xl transition-all duration-150 flex items-center justify-center gap-2 no-underline shadow-[0_4px_12px_rgba(123,31,162,0.15)]">
+            <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z"/></svg>
+            <span>Konsultasi Sekarang</span>
+          </a>
+        </div>
       </div>
 
     </div>
   </div>
 </section>
 
-<!-- ==========================================
-     4. PRICING SECTION (STANDARDIZED SPACING)
-     ========================================== -->
-<section id="pricing-section" class="bg-[#f8fafc] py-20 md:py-28 relative overflow-hidden font-sans selection:bg-teal-600 selection:text-white">
-  <div class="max-w-[1200px] mx-auto px-4 md:px-8">
-    
-    <!-- HEADER PRICING -->
-    <div class="text-center mb-16">
-      <span class="inline-block px-4 py-1.5 rounded-full bg-[#e6f5f4] text-[#00857e] text-[0.78rem] font-bold border border-[#b3e0de] tracking-wide uppercase mb-4">
-        Paket PTE
-      </span>
-      <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-black text-slate-900 mb-4 leading-tight">
-        Pilih Paket Sesuai Kebutuhan Anda
-      </h2>
-      <p class="max-w-[620px] mx-auto text-slate-500 text-[1.05rem] leading-relaxed font-normal">
-        Program fleksibel dengan harga terjangkau untuk semua level kemampuan.
-      </p>
-    </div>
-
-    <!-- PRICING CARDS GRID -->
-    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
-      
-      <!-- PAKET STARTER -->
-      <div class="bg-white rounded-[24px] border border-slate-200 p-8 pt-12 flex flex-col justify-between relative shadow-sm">
-        <div>
-          <h3 class="text-slate-900 text-[1.3rem] font-black tracking-tight">PTE Starter</h3>
-          <p class="text-slate-400 text-[0.85rem] font-bold mt-1 mb-5 uppercase tracking-wider">1 Bulan</p>
-          <p class="text-[2.2rem] font-black text-slate-900 tracking-tight mb-8">Rp 750.000</p>
-          
-          <ul class="flex flex-col gap-4 list-none mb-10 border-t border-slate-100 pt-6">
-            <li class="text-[0.9rem] text-slate-700 font-medium flex items-center gap-3">
-              <span class="w-4.5 h-4.5 rounded-full bg-[#e6f5f4] text-[#009890] flex items-center justify-center text-[0.68rem] font-black shrink-0">✓</span>
-              Akses materi dasar
-            </li>
-            <li class="text-[0.9rem] text-slate-700 font-medium flex items-center gap-3">
-              <span class="w-4.5 h-4.5 rounded-full bg-[#e6f5f4] text-[#009890] flex items-center justify-center text-[0.68rem] font-black shrink-0">✓</span>
-              2x Simulation Test
-            </li>
-            <li class="text-[0.9rem] text-slate-700 font-medium flex items-center gap-3">
-              <span class="w-4.5 h-4.5 rounded-full bg-[#e6f5f4] text-[#009890] flex items-center justify-center text-[0.68rem] font-black shrink-0">✓</span>
-              Group Class 4x/minggu
-            </li>
-            <li class="text-[0.9rem] text-slate-700 font-medium flex items-center gap-3">
-              <span class="w-4.5 h-4.5 rounded-full bg-[#e6f5f4] text-[#009890] flex items-center justify-center text-[0.68rem] font-black shrink-0">✓</span>
-              Recording kelas
-            </li>
-            <li class="text-[0.9rem] text-slate-700 font-medium flex items-center gap-3">
-              <span class="w-4.5 h-4.5 rounded-full bg-[#e6f5f4] text-[#009890] flex items-center justify-center text-[0.68rem] font-black shrink-0">✓</span>
-              E-book persiapan PTE
-            </li>
-            <li class="text-[0.9rem] text-slate-700 font-medium flex items-center gap-3">
-              <span class="w-4.5 h-4.5 rounded-full bg-[#e6f5f4] text-[#009890] flex items-center justify-center text-[0.68rem] font-black shrink-0">✓</span>
-              Grup konsultasi
-            </li>
-          </ul>
-        </div>
-      <a href="https://api.whatsapp.com/send?phone=6285185975993&text=Halo%20Dream%20High,%20saya%20ingin%20mendaftar%20bimbingan%20belajar." 
-   target="_blank" 
-   class="w-full py-3.5 bg-slate-100 hover:bg-slate-200/80 text-slate-700 text-center font-bold text-[0.9rem] rounded-xl transition-colors duration-150 block">
-  Daftar Sekarang
-</a>
-      </div>
-
-      <!-- PAKET INTENSIVE (MOST POPULAR) -->
-      <div class="bg-white rounded-[24px] border-2 border-[#009890] p-8 pt-12 flex flex-col justify-between relative shadow-[0_15px_35px_rgba(0,152,144,0.06)] z-10">
-        <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-[#009890] text-white text-[0.7rem] font-black tracking-widest uppercase px-5 py-1.5 rounded-full whitespace-nowrap shadow-sm">
-          Paling Diminati
-        </div>
-        <div>
-          <h3 class="text-slate-900 text-[1.3rem] font-black tracking-tight">PTE Intensive</h3>
-          <p class="text-[#00857e] text-[0.85rem] font-bold mt-1 mb-5 uppercase tracking-wider">2 Bulan</p>
-          <p class="text-[2.2rem] font-black text-slate-900 tracking-tight mb-8">Rp 1.500.000</p>
-          
-          <ul class="flex flex-col gap-4 list-none mb-10 border-t border-slate-100 pt-6">
-            <li class="text-[0.9rem] text-slate-700 font-medium flex items-center gap-3">
-              <span class="w-4.5 h-4.5 rounded-full bg-[#e6f5f4] text-[#009890] flex items-center justify-center text-[0.68rem] font-black shrink-0">✓</span>
-              Semua fitur Starter
-            </li>
-            <li class="text-[0.9rem] text-slate-700 font-medium flex items-center gap-3">
-              <span class="w-4.5 h-4.5 rounded-full bg-[#e6f5f4] text-[#009890] flex items-center justify-center text-[0.68rem] font-black shrink-0">✓</span>
-              Unlimited Simulation Test
-            </li>
-            <li class="text-[0.9rem] text-slate-700 font-medium flex items-center gap-3">
-              <span class="w-4.5 h-4.5 rounded-full bg-[#e6f5f4] text-[#009890] flex items-center justify-center text-[0.68rem] font-black shrink-0">✓</span>
-              Private Session 2x/minggu
-            </li>
-            <li class="text-[0.9rem] text-slate-700 font-medium flex items-center gap-3">
-              <span class="w-4.5 h-4.5 rounded-full bg-[#e6f5f4] text-[#009890] flex items-center justify-center text-[0.68rem] font-black shrink-0">✓</span>
-              Speaking Assessment
-            </li>
-            <li class="text-[0.9rem] text-slate-700 font-medium flex items-center gap-3">
-              <span class="w-4.5 h-4.5 rounded-full bg-[#e6f5f4] text-[#009890] flex items-center justify-center text-[0.68rem] font-black shrink-0">✓</span>
-              Writing Correction
-            </li>
-            <li class="text-[0.9rem] text-slate-700 font-medium flex items-center gap-3">
-              <span class="w-4.5 h-4.5 rounded-full bg-[#e6f5f4] text-[#009890] flex items-center justify-center text-[0.68rem] font-black shrink-0">✓</span>
-              Strategi skor tinggi
-            </li>
-            <li class="text-[0.9rem] text-slate-700 font-medium flex items-center gap-3">
-              <span class="w-4.5 h-4.5 rounded-full bg-[#e6f5f4] text-[#009890] flex items-center justify-center text-[0.68rem] font-black shrink-0">✓</span>
-              Garansi repeat class
-            </li>
-          </ul>
-        </div>
-       
-        <a href="https://api.whatsapp.com/send?phone=6285185975993&text=Halo%20Dream%20High,%20saya%20ingin%20mendaftar%20bimbingan%20belajar." 
-   target="_blank" 
-   class="w-full py-3.5 bg-[#009890] hover:bg-[#00857e] text-white text-center font-bold text-[0.9rem] rounded-xl shadow-[0_4px_12px_rgba(0,152,144,0.15)] transition-colors duration-150 block">
-  Daftar Sekarang
-</a>
-      </div>
-
-      <!-- PAKET PRIVATE -->
-      <div class="bg-white rounded-[24px] border border-slate-200 p-8 pt-12 flex flex-col justify-between relative shadow-sm">
-        <div>
-          <h3 class="text-slate-900 text-[1.3rem] font-black tracking-tight">PTE Private</h3>
-          <p class="text-slate-400 text-[0.85rem] font-bold mt-1 mb-5 uppercase tracking-wider">1 Bulan</p>
-          <p class="text-[2.2rem] font-black text-slate-900 tracking-tight mb-8">Rp 3.000.000</p>
-          
-          <ul class="flex flex-col gap-4 list-none mb-10 border-t border-slate-100 pt-6">
-            <li class="text-[0.9rem] text-slate-700 font-medium flex items-center gap-3">
-              <span class="w-4.5 h-4.5 rounded-full bg-[#e6f5f4] text-[#009890] flex items-center justify-center text-[0.68rem] font-black shrink-0">✓</span>
-              Kelas private 1-on-1
-            </li>
-            <li class="text-[0.9rem] text-slate-700 font-medium flex items-center gap-3">
-              <span class="w-4.5 h-4.5 rounded-full bg-[#e6f5f4] text-[#009890] flex items-center justify-center text-[0.68rem] font-black shrink-0">✓</span>
-              Customized curriculum
-            </li>
-            <li class="text-[0.9rem] text-slate-700 font-medium flex items-center gap-3">
-              <span class="w-4.5 h-4.5 rounded-full bg-[#e6f5f4] text-[#009890] flex items-center justify-center text-[0.68rem] font-black shrink-0">✓</span>
-              Flexible schedule
-            </li>
-            <li class="text-[0.9rem] text-slate-700 font-medium flex items-center gap-3">
-              <span class="w-4.5 h-4.5 rounded-full bg-[#e6f5f4] text-[#009890] flex items-center justify-center text-[0.68rem] font-black shrink-0">✓</span>
-              Unlimited simulation
-            </li>
-            <li class="text-[0.9rem] text-slate-700 font-medium flex items-center gap-3">
-              <span class="w-4.5 h-4.5 rounded-full bg-[#e6f5f4] text-[#009890] flex items-center justify-center text-[0.68rem] font-black shrink-0">✓</span>
-              Personal mentor
-            </li>
-            <li class="text-[0.9rem] text-slate-700 font-medium flex items-center gap-3">
-              <span class="w-4.5 h-4.5 rounded-full bg-[#e6f5f4] text-[#009890] flex items-center justify-center text-[0.68rem] font-black shrink-0">✓</span>
-              Score guarantee program
-            </li>
-            <li class="text-[0.9rem] text-slate-700 font-medium flex items-center gap-3">
-              <span class="w-4.5 h-4.5 rounded-full bg-[#e6f5f4] text-[#009890] flex items-center justify-center text-[0.68rem] font-black shrink-0">✓</span>
-              Support 24/7
-            </li>
-          </ul>
-        </div>
-        <a href="https://api.whatsapp.com/send?phone=6285185975993&text=Halo%20Dream%20High,%20saya%20ingin%20mendaftar%20bimbingan%20belajar." 
-   target="_blank" 
-   class="w-full py-3.5 bg-slate-100 hover:bg-slate-200/80 text-slate-700 text-center font-bold text-[0.9rem] rounded-xl transition-colors duration-150 block">
-  Daftar Sekarang
-</a>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<section id="testimonials-section" class="bg-[#f8fafc] py-20 md:py-28 relative overflow-hidden font-sans selection:bg-teal-600 selection:text-white">
+<section id="testimonials-section" class="bg-[#f8fafc] pt-12 pb-6 relative overflow-hidden font-sans selection:bg-teal-600 selection:text-white">
   <div class="max-w-[1200px] mx-auto px-6 md:px-8">
     
-    <!-- HEADER TESTIMONI -->
-    <div class="text-center mb-16">
-      <span class="inline-block px-4 py-1.5 rounded-full bg-[#e6f5f4] text-[#00857e] text-[0.78rem] font-bold border border-[#b3e0de] tracking-wide uppercase mb-4">
+    <div class="text-center mb-12"> <span class="inline-block px-4 py-1.5 rounded-full bg-[#e6f5f4] text-[#00857e] text-[0.78rem] font-bold border border-[#b3e0de] tracking-wide uppercase mb-4">
         Testimoni
       </span>
-      <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-black text-slate-900 mb-4 leading-tight">
-        Cerita Sukses Alumni
+      <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-black text-slate-950 mb-4 leading-tight">
+        Cerita  Alumni
       </h2>
     </div>
 
-    <!-- GRID KARTU TESTIMONI (LOCKED / NO TRANSITION SCALE / NO MOTION) -->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
+    <div class="swiper testimoniSwiper">
+      <div class="swiper-wrapper items-stretch">
+        
+        <div class="swiper-slide h-auto bg-white p-6 md:p-8 rounded-[20px] border border-slate-100 shadow-[0_4px_20px_rgba(15,23,42,0.01)] flex flex-col justify-between">
+          <div class="mb-6">
+            <div class="text-teal-600 text-[0.95rem] mb-4 tracking-wide flex gap-0.5">★★★★★</div>
+            <p class="text-slate-950 text-[0.95rem] leading-relaxed font-normal italic">
+              "Awalnya skor saya stuck di 50-an. Setelah 2 bulan di Dream High, alhamdulillah langsung dapat 79! Metodenya efektif banget."
+            </p>
+          </div>
+          <div class="flex items-center gap-3.5 border-t border-slate-100 pt-5">
+            <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Anisa Rahma" class="w-10 h-10 rounded-full object-cover bg-slate-100 flex-shrink-0" />
+            <div class="overflow-hidden">
+              <h4 class="text-slate-950 text-[0.92rem] font-bold tracking-tight truncate">Anisa Rahma</h4>
+              <p class="text-teal-600 text-[0.75rem] mt-0.5 truncate font-bold">PTE Intensive • Skor: 79+</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide h-auto bg-white p-6 md:p-8 rounded-[20px] border border-slate-100 shadow-[0_4px_20px_rgba(15,23,42,0.01)] flex flex-col justify-between">
+          <div class="mb-6">
+            <div class="text-teal-600 text-[0.95rem] mb-4 tracking-wide flex gap-0.5">★★★★★</div>
+            <p class="text-slate-950 text-[0.95rem] leading-relaxed font-normal italic">
+              "Proses WHV yang ribet jadi mudah dengan pendampingan Dream High. Timnya responsif dan sangat membantu."
+            </p>
+          </div>
+          <div class="flex items-center gap-3.5 border-t border-slate-100 pt-5">
+            <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Budi Santoso" class="w-10 h-10 rounded-full object-cover bg-slate-100 flex-shrink-0" />
+            <div class="overflow-hidden">
+              <h4 class="text-slate-950 text-[0.92rem] font-bold tracking-tight truncate">Budi Santoso</h4>
+              <p class="text-teal-600 text-[0.75rem] mt-0.5 truncate font-bold">WHV Consulting • Status: Granted</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide h-auto bg-white p-6 md:p-8 rounded-[20px] border border-slate-100 shadow-[0_4px_20px_rgba(15,23,42,0.01)] flex flex-col justify-between">
+          <div class="mb-6">
+            <div class="text-teal-600 text-[0.95rem] mb-4 tracking-wide flex gap-0.5">★★★★★</div>
+            <p class="text-slate-950 text-[0.95rem] leading-relaxed font-normal italic">
+              "Kelas private sangat worth it! Mentor benar-benar fokus pada weakness saya dan hasilnya luar biasa."
+            </p>
+          </div>
+          <div class="flex items-center gap-3.5 border-t border-slate-100 pt-5">
+            <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Dewi Kartika" class="w-10 h-10 rounded-full object-cover bg-slate-100 flex-shrink-0" />
+            <div class="overflow-hidden">
+              <h4 class="text-slate-950 text-[0.92rem] font-bold tracking-tight truncate">Dewi Kartika</h4>
+              <p class="text-teal-600 text-[0.75rem] mt-0.5 truncate font-bold">PTE Private • Skor: 85</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide h-auto bg-white p-6 md:p-8 rounded-[20px] border border-slate-100 shadow-[0_4px_20px_rgba(15,23,42,0.01)] flex flex-col justify-between">
+          <div class="mb-6">
+            <div class="text-teal-600 text-[0.95rem] mb-4 tracking-wide flex gap-0.5">★★★★★</div>
+            <p class="text-slate-950 text-[0.95rem] leading-relaxed font-normal italic">
+              "Kelas private sangat worth it! Mentor benar-benar fokus pada weakness saya dan hasilnya luar biasa."
+            </p>
+          </div>
+          <div class="flex items-center gap-3.5 border-t border-slate-100 pt-5">
+            <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Dewi Kartika" class="w-10 h-10 rounded-full object-cover bg-slate-100 flex-shrink-0" />
+            <div class="overflow-hidden">
+              <h4 class="text-slate-950 text-[0.92rem] font-bold tracking-tight truncate">Dewi Kartika</h4>
+              <p class="text-teal-600 text-[0.75rem] mt-0.5 truncate font-bold">PTE Private • Skor: 85</p>
+            </div>
+          </div>
+        </div>
+
+      </div> 
       
-      <!-- KARTU TESTIMONI 1: ANISA RAHMA -->
-      <div class="bg-white p-8 rounded-[20px] border border-slate-100 shadow-[0_4px_20px_rgba(15,23,42,0.01)] flex flex-col justify-between">
-        <div class="mb-6">
-          <!-- Star Elements Solid Teal -->
-          <div class="text-[#009890] text-[0.95rem] mb-4 tracking-wide flex gap-0.5">★★★★★</div>
-          <p class="text-slate-700 text-[0.95rem] leading-relaxed font-normal italic">
-            "Awalnya skor saya stuck di 50-an. Setelah 2 bulan di Dream High, alhamdulillah langsung dapat 79! Metodenya efektif banget."
-          </p>
-        </div>
-        <!-- Profile Meta -->
-        <div class="flex items-center gap-3.5 border-t border-slate-100 pt-5">
-          <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Anisa Rahma" class="w-10 h-10 rounded-full object-cover bg-slate-100 flex-shrink-0" />
-          <div class="overflow-hidden">
-            <h4 class="text-slate-900 text-[0.92rem] font-bold tracking-tight truncate">Anisa Rahma</h4>
-            <p class="text-[#009890] text-[0.75rem] mt-0.5 truncate font-semibold">PTE Intensive • Skor: 79+</p>
-          </div>
-        </div>
+      <div class="flex justify-center gap-4 mt-4">
+        <button class="swiper-button-prev-custom w-12 h-12 rounded-full border border-slate-200 bg-white flex items-center justify-center text-slate-700 hover:bg-teal-600 hover:text-white hover:border-teal-600 transition-all duration-300 shadow-sm cursor-pointer">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+          </svg>
+        </button>
+        <button class="swiper-button-next-custom w-12 h-12 rounded-full border border-slate-200 bg-white flex items-center justify-center text-slate-700 hover:bg-teal-600 hover:text-white hover:border-teal-600 transition-all duration-300 shadow-sm cursor-pointer">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+          </svg>
+        </button>
       </div>
-
-      <!-- KARTU TESTIMONI 2: BUDI SANTOSO -->
-      <div class="bg-white p-8 rounded-[20px] border border-slate-100 shadow-[0_4px_20px_rgba(15,23,42,0.01)] flex flex-col justify-between">
-        <div class="mb-6">
-          <div class="text-[#009890] text-[0.95rem] mb-4 tracking-wide flex gap-0.5">★★★★★</div>
-          <p class="text-slate-700 text-[0.95rem] leading-relaxed font-normal italic">
-            "Proses WHV yang ribet jadi mudah dengan pendampingan Dream High. Timnya responsif dan sangat membantu."
-          </p>
-        </div>
-        <!-- Profile Meta -->
-        <div class="flex items-center gap-3.5 border-t border-slate-100 pt-5">
-          <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Budi Santoso" class="w-10 h-10 rounded-full object-cover bg-slate-100 flex-shrink-0" />
-          <div class="overflow-hidden">
-            <h4 class="text-slate-900 text-[0.92rem] font-bold tracking-tight truncate">Budi Santoso</h4>
-            <p class="text-[#009890] text-[0.75rem] mt-0.5 truncate font-semibold">WHV Consulting • Status: Granted</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- KARTU TESTIMONI 3: DEWI KARTIKA -->
-      <div class="bg-white p-8 rounded-[20px] border border-slate-100 shadow-[0_4px_20px_rgba(15,23,42,0.01)] flex flex-col justify-between">
-        <div class="mb-6">
-          <div class="text-[#009890] text-[0.95rem] mb-4 tracking-wide flex gap-0.5">★★★★★</div>
-          <p class="text-slate-700 text-[0.95rem] leading-relaxed font-normal italic">
-            "Kelas private sangat worth it! Mentor benar-benar fokus pada weakness saya dan hasilnya luar biasa."
-          </p>
-        </div>
-        <!-- Profile Meta -->
-        <div class="flex items-center gap-3.5 border-t border-slate-100 pt-5">
-          <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Dewi Kartika" class="w-10 h-10 rounded-full object-cover bg-slate-100 flex-shrink-0" />
-          <div class="overflow-hidden">
-            <h4 class="text-slate-900 text-[0.92rem] font-bold tracking-tight truncate">Dewi Kartika</h4>
-            <p class="text-[#009890] text-[0.75rem] mt-0.5 truncate font-semibold">PTE Private • Skor: 85</p>
-          </div>
-        </div>
-      </div>
-
     </div>
   </div>
 </section>
 
-<footer class="bg-[#0b1329] relative text-white pt-24 pb-8 border-t border-slate-800/60 overflow-hidden font-sans selection:bg-teal-600 selection:text-white">
+<footer class="bg-[#0b1329] relative text-white pt-12 pb-8 border-t border-slate-800/80 overflow-hidden font-sans selection:bg-teal-600 selection:text-white">
   
-  <!-- Subtle Gradient Glow Top Accent & Mesh Overlay -->
-  <div class="absolute top-0 left-1/4 -translate-x-1/2 w-[500px] h-[200px] bg-gradient-to-b from-teal-500/10 to-transparent blur-[100px] pointer-events-none"></div>
-  <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.02),transparent_70%)] pointer-events-none"></div>
+  <div class="absolute top-0 left-1/4 -translate-x-1/2 w-[500px] h-[150px] bg-gradient-to-b from-teal-500/10 to-transparent blur-[80px] pointer-events-none"></div>
   
   <div class="max-w-[1200px] mx-auto px-6 md:px-8 relative z-10">
     
-    <!-- MAIN FOOTER CONTENT GRID -->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1.2fr] gap-12 lg:gap-16 pb-16 border-b border-slate-800/60">
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-10 pb-8 border-b border-slate-800/60 items-start">
       
-      <!-- KOLOM 1: BRAND IDENTITY -->
-      <div class="flex flex-col items-start">
-        <a href="#hero" class="group flex items-center gap-4 mb-6 no-underline">
-          <div class="w-14 h-14 rounded-2xl bg-white p-2 flex items-center justify-center shadow-[0_8px_30px_rgb(0,0,0,0.12)] transition-transform duration-500 group-hover:rotate-3">
+      <div class="md:col-span-5 flex flex-col items-start space-y-4">
+        <a href="#hero" class="group flex items-center gap-3.5 no-underline">
+          <div class="w-12 h-12 rounded-xl bg-white p-2 flex items-center justify-center shadow-lg shrink-0 transition-transform duration-500 group-hover:rotate-3">
             <img src="./Untitled_design__5_-removebg-preview.png" class="w-full h-full object-contain" alt="Logo Hafiza Edukasi">
           </div>
           <div>
-            <span class="block font-black text-[1.25rem] text-slate-50 tracking-wide uppercase leading-tight">Hafiza Edukasi</span>
-            <span class="block text-[0.85rem] font-bold text-teal-400 tracking-widest uppercase mt-0.5">Ekselensia</span>
+            <span class="block font-sans text-[1.2rem] font-black text-slate-50 tracking-wide uppercase leading-tight">Hafiza Edukasi</span>
+            <span class="block text-[0.8rem] font-bold text-teal-400 tracking-widest uppercase mt-0.5">Ekselensia</span>
           </div>
         </a>
-        <p class="text-slate-400 text-[0.92rem] leading-relaxed mb-8 max-w-[340px]">
-       Hadir sejak 2026 sebagai ekosistem pendidikan terintegrasi yang menyediakan layanan dari tahap pendidikan dasar, persiapan studi & karier internasional, hingga pengembangan profesional bagi pendidik dan peneliti di kancah global.
+        
+        <p class="hidden md:block text-slate-400 text-[0.88rem] leading-relaxed max-w-[320px] font-normal pl-1">
+          Ekosistem pendidikan terintegrasi yang menghadirkan layanan global, inovasi akademik adaptif, serta pusat riset dan pengembangan profesional pendidik.
         </p>
-        <a href="./aboutusduplikat.html" class="group/btn inline-flex items-center gap-3 px-6 py-3 bg-gradient-to-r from-teal-500 to-teal-600 text-white text-[0.85rem] font-bold tracking-wider uppercase rounded-xl shadow-lg shadow-teal-500/10 transition-all duration-300 hover:from-teal-600 hover:to-teal-700 hover:shadow-teal-600/20 hover:-translate-y-0.5">
-          Selengkapnya
-          <svg class="w-4 h-4 transition-transform duration-300 group-hover/btn:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
-        </a>
+        
+        <!-- <div class="hidden md:inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-slate-900/60 border border-slate-800/80 text-[0.7rem] font-bold text-teal-400 uppercase tracking-wider shadow-inner">
+          <span class="w-1.5 h-1.5 rounded-full bg-teal-400 animate-pulse"></span>
+          Official Corporate Entity
+        </div> -->
       </div>
       
-      <!-- KOLOM 2: DETIL KONTAK & KANTOR -->
-      <div>
-        <h4 class="text-[0.85rem] font-black text-slate-400 tracking-[0.15em] uppercase mb-8 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-teal-500 after:mt-3">
-          Hubungi Kami
+      <div class="md:col-span-3">
+        <h4 class="text-[0.8rem] font-black text-slate-400 tracking-[0.2em] uppercase mb-4 relative after:content-[''] after:block after:w-6 after:h-[2px] after:bg-teal-500 after:mt-2">
+          Navigasi
         </h4>
-        <div class="flex flex-col gap-5">
-          <!-- Alamat -->
-          <div class="flex gap-4 items-start group">
-            <div class="w-10 h-10 rounded-xl bg-slate-800/50 border border-slate-700/40 flex items-center justify-center shrink-0 text-teal-400 transition-colors duration-300 group-hover:bg-teal-500/10 group-hover:border-teal-500/30">
-              <svg class="w-5 h-5 fill-none stroke-current stroke-[1.8]" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            </div>
-            <p class="text-slate-300 text-[0.92rem] leading-relaxed pt-1">
-              Jl. Dahlia III No. 150 B, Depok Jaya, Kota Depok, Jawa Barat
-            </p>
-          </div>
-          <!-- Bisnis/Divisi -->
-          <div class="flex gap-4 items-start group">
-            <div class="w-10 h-10 rounded-xl bg-slate-800/50 border border-slate-700/40 flex items-center justify-center shrink-0 text-teal-400 transition-colors duration-300 group-hover:bg-teal-500/10 group-hover:border-teal-500/30">
-             <svg class="w-5 h-5 fill-none stroke-current stroke-[1.8]" viewBox="0 0 24 24">
-  <path
-    stroke-linecap="round"
-    stroke-linejoin="round"
-    d="M2.25 4.5A2.25 2.25 0 014.5 2.25h3A2.25 2.25 0 019.75 4.5v1.372a2.25 2.25 0 01-.659 1.591l-1.1 1.1a16.5 16.5 0 007.037 7.037l1.1-1.1a2.25 2.25 0 011.591-.659H19.5a2.25 2.25 0 012.25 2.25v3A2.25 2.25 0 0119.5 21.75h-.75C9.913 21.75 2.25 14.087 2.25 4.5z"
-  />
-</svg>
-            </div>
-            <p class="text-slate-300 text-[0.92rem] leading-relaxed pt-2">
-              085185975993
-            </p>
-          </div>
-          <!-- Email -->
-          <div class="flex gap-4 items-start group">
-            <div class="w-10 h-10 rounded-xl bg-slate-800/50 border border-slate-700/40 flex items-center justify-center shrink-0 text-teal-400 transition-colors duration-300 group-hover:bg-teal-500/10 group-hover:border-teal-500/30">
-              <svg class="w-5 h-5 fill-none stroke-current stroke-[1.8]" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-            </div>
-            <a href="mailto:info@hafizaedukasi.id" class="text-slate-300 text-[0.92rem] leading-relaxed pt-2 hover:text-teal-400 transition-colors duration-200">
-              info@hafizaedukasi.id
-            </a>
-          </div>
+        <div class="grid grid-cols-2 md:grid-cols-1 gap-y-3 gap-x-4">
+          <a href="./index.html" class="group text-[0.88rem] font-medium text-slate-300 no-underline transition-colors duration-200 hover:text-teal-400">Home</a>
+          <a href="./aboutusduplikat.html" class="group text-[0.88rem] font-medium text-slate-300 no-underline transition-colors duration-200 hover:text-teal-400">Tentang Kami</a>
+          <a href="./artikel.html" class="group text-[0.88rem] font-medium text-slate-300 no-underline transition-colors duration-200 hover:text-teal-400">Artikel</a>
+          <a href="./contactduplicat.html" class="group text-[0.88rem] font-medium text-slate-300 no-underline transition-colors duration-200 hover:text-teal-400">Kontak</a>
         </div>
       </div>
       
-      <!-- KOLOM 3: EXPLORE LINKS (NAVIGASI MODERN) -->
-      <div>
-        <h4 class="text-[0.85rem] font-black text-slate-400 tracking-[0.15em] uppercase mb-8 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-teal-500 after:mt-3">
-          Navigasi 
+<div class="md:col-span-4">
+        <h4 class="text-[0.8rem] font-black text-slate-400 tracking-[0.2em] uppercase mb-4 relative after:content-[''] after:block after:w-6 after:h-[2px] after:bg-teal-500 after:mt-2">
+          Hubungi Kami
         </h4>
-        <div class="grid grid-cols-2 gap-x-8 gap-y-4">
-          <ul class="list-none p-0 m-0 flex flex-col gap-4">
-            <li>
-              <a href="./homepageduplikat2.html" class="group flex items-center gap-2 text-[0.9rem] font-semibold text-slate-300 no-underline transition-all duration-300 hover:text-teal-400">
-                <span class="w-1.5 h-1.5 rounded-full bg-teal-500 scale-0 transition-transform duration-300 group-hover:scale-100"></span>
-                Home
-              </a>
-            </li>
-            <!-- <li>
-              <a href="" class="group flex items-center gap-2 text-[0.9rem] font-semibold text-slate-300 no-underline transition-all duration-300 hover:text-teal-400">
-                <span class="w-1.5 h-1.5 rounded-full bg-teal-500 scale-0 transition-transform duration-300 group-hover:scale-100"></span>
-                Layanan
-              </a>
-            </li> -->
-            <li>
-              <a href="./contactduplicat.html" class="group flex items-center gap-2 text-[0.9rem] font-semibold text-slate-300 no-underline transition-all duration-300 hover:text-teal-400">
-                <span class="w-1.5 h-1.5 rounded-full bg-teal-500 scale-0 transition-transform duration-300 group-hover:scale-100"></span>
-                Kontak
-              </a>
-            </li>
-          </ul>
-          <ul class="list-none p-0 m-0 flex flex-col gap-4">
-            <li>
-              <a href="./aboutusduplikat.html" class="group flex items-center gap-2 text-[0.9rem] font-semibold text-slate-300 no-underline transition-all duration-300 hover:text-teal-400">
-                <span class="w-1.5 h-1.5 rounded-full bg-teal-500 scale-0 transition-transform duration-300 group-hover:scale-100"></span>
-                Tentang Kami
-              </a>
-            </li>
-            <li>
-              <a href="./artikel.html" class="group flex items-center gap-2 text-[0.9rem] font-semibold text-slate-300 no-underline transition-all duration-300 hover:text-teal-400">
-                <span class="w-1.5 h-1.5 rounded-full bg-teal-500 scale-0 transition-transform duration-300 group-hover:scale-100"></span>
-                Artikel
-              </a>
-            </li>
-          </ul>
+        <div class="flex flex-col space-y-3">
+          
+          <div class="flex gap-3 items-start">
+            <div class="w-8 h-8 rounded-lg bg-slate-900/60 border border-slate-800 flex items-center justify-center shrink-0 text-teal-400">
+              <svg class="w-3.5 h-3.5 fill-none stroke-current stroke-[2]" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <p class="text-slate-300 text-[0.85rem] leading-relaxed pt-0.5 font-normal">
+              Jl. Dahlia III No. 150 B, Depok Jaya, Kota Depok, Jawa Barat
+            </p>
+          </div>
+          
+          <div class="flex gap-3 items-center group">
+            <div class="w-8 h-8 rounded-lg bg-slate-900/60 border border-slate-800 flex items-center justify-center shrink-0 text-teal-400">
+              <svg class="w-3.5 h-3.5 fill-none stroke-current stroke-[2]" viewBox="0 0 24 24"><path d="M2.25 4.5A2.25 2.25 0 014.5 2.25h3A2.25 2.25 0 019.75 4.5v1.372a2.25 2.25 0 01-.659 1.591l-1.1 1.1a16.5 16.5 0 007.037 7.037l1.1-1.1a2.25 2.25 0 011.591-.659H19.5a2.25 2.25 0 012.25 2.25v3A2.25 2.25 0 0119.5 21.75h-.75C9.913 21.75 2.25 14.087 2.25 4.5z"/></svg>
+            </div>
+            <p class="text-slate-300 text-[0.88rem] font-semibold tracking-wide">085185975993</p>
+          </div>
+          
+          <div class="flex gap-3 items-center group">
+            <div class="w-8 h-8 rounded-lg bg-slate-900/60 border border-slate-800 flex items-center justify-center shrink-0 text-teal-400">
+              <svg class="w-3.5 h-3.5 fill-none stroke-current stroke-[2]" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            </div>
+            <a href="mailto:info@hafizaedukasi.id" class="text-slate-300 text-[0.88rem] hover:text-teal-400 transition-colors duration-200 no-underline font-medium">
+              info@hafizaedukasi.id
+            </a>
+          </div>
+          
         </div>
       </div>
       
     </div>
 
-    <!-- FOOTER BOTTOM BAR (COPYRIGHT & SOCMED) -->
-    <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
-      <p class="text-[0.85rem] text-slate-500 font-medium">
-        &copy; 2026 <span class="text-slate-400 font-semibold">PT. Hafiza Edukasi Ekselensia</span>. All Rights Reserved.
+    <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left">
+      <p class="text-[0.8rem] text-slate-500 font-normal">
+        &copy; 2026 <span class="text-slate-400 font-medium">PT. Hafiza Edukasi Ekselensia</span>. All Rights Reserved.
       </p>
       
-      <!-- Premium Social Media Badges -->
       <div class="flex gap-3">
-        <!-- Instagram -->
-        <a href="https://instagram.com/pte_whv" target="_blank" rel="noopener"  aria-label="Instagram" class="w-9 h-9 rounded-xl bg-slate-800/40 border border-slate-700/30 flex items-center justify-center text-slate-400 transition-all duration-300 hover:text-white hover:bg-gradient-to-tr hover:from-amber-500 hover:to-purple-600 hover:border-transparent hover:-translate-y-1">
+        <a href="https://instagram.com/pte_whv" target="_blank" rel="noopener" aria-label="Instagram" class="w-8.5 h-8.5 rounded-xl bg-slate-900/60 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:bg-gradient-to-tr hover:from-amber-500 hover:to-purple-600 hover:border-transparent transition-all duration-300">
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
         </a>
-        <!-- WhatsApp -->
-        <a href="https://api.whatsapp.com/send?phone=6285185975993&text=Halo%20Dream%20High,%20saya%20ingin%20bertanya%20." target="_blank" rel="noopener" aria-label="WhatsApp" class="w-9 h-9 rounded-xl bg-slate-800/40 border border-slate-700/30 flex items-center justify-center text-slate-400 transition-all duration-300 hover:text-white hover:bg-emerald-600 hover:border-transparent hover:-translate-y-1">
+        <a href="https://api.whatsapp.com/send?phone=6285185975993&text=Halo%20Dream%20High,%20saya%20ingin%20bertanya%20." target="_blank" rel="noopener" aria-label="WhatsApp" class="w-8.5 h-8.5 rounded-xl bg-slate-900/60 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:bg-emerald-600 hover:border-transparent transition-all duration-300">
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
         </a>
-        <!-- TikTok -->
-        <a href="https://tiktok.com/@pte_whv" target="_blank" rel="noopener"   aria-label="TikTok" class="w-9 h-9 rounded-xl bg-slate-800/40 border border-slate-700/30 flex items-center justify-center text-slate-400 transition-all duration-300 hover:text-white hover:bg-black hover:border-transparent hover:-translate-y-1">
+        <a href="https://tiktok.com/@pte_whv" target="_blank" rel="noopener" aria-label="TikTok" class="w-8.5 h-8.5 rounded-xl bg-slate-900/60 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:bg-slate-950 hover:border-slate-800 transition-all duration-300">
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
         </a>
       </div>
@@ -836,8 +608,7 @@
 
 <div class="fixed bottom-6 right-6 z-50 flex flex-col items-center gap-3 font-sans">
   
-  <!-- ================= SOSMED MENU ANAK (VERSI IKON SUPER SHARP & PRESISI) ================= -->
-  
+
   <!-- WhatsApp (Ikon Font Awesome Premium) -->
   <a href="https://api.whatsapp.com/send?phone=6285185975993&text=Halo%20Dream%20High,%20saya%20ingin%20bertanya%20." target="_blank" rel="noopener" 
      id="fab-wa" 
@@ -990,6 +761,22 @@ function toggleMobileMenu() {
       });
     }
   }
+
+
+  const swiper = new Swiper('.testimoniSwiper', {
+    slidesPerView: 1,       // Mengatur tampilan 1 kolom di HP (Mobile)
+    spaceBetween: 24,       // Jarak antar kartu
+    grabCursor: true, 
+    loop: true,             // Membuat slider bisa berputar terus tanpa mentok
+    navigation: {
+      nextEl: '.swiper-button-next-custom',
+      prevEl: '.swiper-button-prev-custom',
+    },
+    breakpoints: {
+      768: { slidesPerView: 2 },
+      1024: { slidesPerView: 3 } // Mengatur tampilan 3 kolom di Laptop (Desktop)
+    }
+  });
 </script>
 
 </html>
